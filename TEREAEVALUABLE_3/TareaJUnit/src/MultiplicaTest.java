@@ -1,16 +1,15 @@
-public class Test1 {
+import static org.junit.Assert.*;
+import org.junit.Test;
 
-    // Metodo que multiplica dos números enteros
-    public int multiplica(int a, int b) {
-        return a * b;
-    }
-
-    // Metodo que calcula el factorial de un número
-    public int factorial(int numero) {
-        int factorial = numero;
-        for (int i = (numero - 1); i > 1; i--) {
-            factorial = factorial * i;
-        }
-        return factorial;
+public class MultiplicaTest {
+    @Test
+    public void testMultiplica() {
+        System.out.println("Ejecutando: testMultiplica");
+        Test1 instance = new Test1();
+        int a = 2;
+        int b = 2;
+        int expResult = 4;
+        int result = instance.multiplica(a, b);
+        assertEquals(expResult, result);
     }
 }
